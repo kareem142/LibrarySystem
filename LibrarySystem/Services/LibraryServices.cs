@@ -1,4 +1,4 @@
-﻿using ConsoleTheme;
+﻿using LibrarySystem.Helpers;
 using LibrarySystem.Models;
 using System;
 using System.Collections.Generic;
@@ -57,7 +57,7 @@ _displayservices.ShowRegisterSuccess(member);
         {
             string memberId = ThemeHelper.Prompt("Member ID");
             Member member = _branch.FindMember(memberId);
-            _displayservices.ShowRegisterSuccess(member);
+            _displayservices.PrintSectiontitles(member);
         }
     }
 }
