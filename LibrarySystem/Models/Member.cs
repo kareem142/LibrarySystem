@@ -36,7 +36,7 @@ namespace LibrarySystem.Models
         //GetHistoryDisblay
         public String GethistoryTransaction()
         {
-            if (_transactions.Count > 0)
+            if (_transactions.Count == 0)
                 return "No Transaction Found";
            StringBuilder result = new StringBuilder();
             for (int i = 0; i < Transactions.Count; i++)
