@@ -52,12 +52,12 @@ namespace LibrarySystem.Models
             string statues = ReturnDate.HasValue ? "Returned" : "Active";
             decimal Fine = CalculateFine();
             string fineLine = Fine > 0 ? $"{Fine:f2} EGP" : "None";
-            string returninfo = ReturnDate.HasValue ? ReturnDate.Value.ToString("dd/mm/yyyy") : "Not Returned Yet";
+            string returninfo = ReturnDate.HasValue ? ReturnDate.Value.ToString("dd/MM/yyyy") : "Not Returned Yet";
 
             return $@"---Transaction {TransactionID}
 Book : {BookCOPY.Book.Title}
 Copy ID : {BookCOPY.CopyId}
-Due : {DueDate.ToString("dd/mm/yyyy")}
+Due : {DueDate.ToString("dd/MM/yyyy")}
 Returned:{returninfo}
 statues : {statues}
 Fine : {fineLine}s
