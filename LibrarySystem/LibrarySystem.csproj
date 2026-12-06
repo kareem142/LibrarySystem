@@ -11,10 +11,4 @@
     <Folder Include="Extentions\" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Reference Include="ConsoleTheme">
-      <HintPath>..\..\..\..\Downloads\ConsoleTheme-master\ConsoleTheme\bin\Debug\net8.0\ConsoleTheme.dll</HintPath>
-    </Reference>
-  </ItemGroup>
-
 </Project>
