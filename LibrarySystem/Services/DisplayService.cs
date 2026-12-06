@@ -1,4 +1,4 @@
-﻿using ConsoleTheme;
+﻿using LibrarySystem.Helpers;
 using LibrarySystem.Models;
 using System;
 using System.Collections.Generic;
@@ -90,7 +90,7 @@ namespace LibrarySystem.Services
         public void ShowBorrowSuccess(BookCOPY copy, Member member)
         {
             ThemeHelper.PrintSuccess($"Copy{copy.CopyId} : {copy.Book.Title} Borrowed By {member.Name}");
-            ThemeHelper.PrintSuccess($"Due Date :{copy.ActiveTransaction!.DueDate:dd/mm/yyyy}");
+            ThemeHelper.PrintSuccess($"Due Date :{copy.ActiveTransaction!.DueDate:dd/MM/yyyy}");
 
         }
 
