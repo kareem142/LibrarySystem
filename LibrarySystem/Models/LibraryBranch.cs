@@ -52,7 +52,7 @@ namespace LibrarySystem.Models
         }
         public Member RegisterMember(string name, DateOnly? dateofbirth, string email, string phone, DateOnly membershipdate)
         {
-            var Member = new Member(name,email,dateofbirth, phone, membershipdate);
+            var Member = new Member(name, phone, dateofbirth, email, membershipdate);
             _members.Add(Member);
             return Member;
         }
@@ -71,7 +71,7 @@ namespace LibrarySystem.Models
             for (int i = 0; i < _bookCOPies.Count; i++)
             {
 
-                if (_members[i].MembershipId == copyID.ToUpperInvariant())
+                if (_bookCOPies[i].CopyId == copyID.ToUpperInvariant())
                     return _bookCOPies[i];
             }
             throw new InvalidOperationException("Copy Not Found");
